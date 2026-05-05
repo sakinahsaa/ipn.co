@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <title>ipn.co</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+<header class="navbar">
+  <h1 class="logo">IPN.CO</h1>
+
+  <nav class="menu">
+
+    <!-- DROPDOWN PRODUK -->
+    <div class="dropdown">
+      <button class="dropbtn" onclick="toggleDropdown()">Produk ▾</button>
+
+      <div id="dropdownMenu" class="dropdown-menu">
+        <a href="#" onclick="filterProduk('all')">Semua</a>
+        <a href="#" onclick="filterProduk('hobi')">Hobi</a>
+        <a href="#" onclick="filterProduk('lifestyle')">Lifestyle</a>
+      </div>
+    </div>
+
+    <a href="#testi">Ulasan</a>
+    <a href="#kontak">Kontak</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <div class="overlay"></div>
+  <div class="hero-text">
+    <h2>Solusi Hobi & Lifestyle Modern</h2>
+    <p>Belanja mudah untuk kebutuhan dan gaya hidup berkualitas</p>
+  </div>
+</section>
+
+<section id="produk" class="produk">
+  <h2>Produk Unggulan</h2>
+
+  <div class="produk-container">
+
+    <div class="card" data-kategori="hobi">
+      <span class="kategori">Hobi</span>
+      <img src="images/pancing.jpeg">
+      <h3>Umpan Cumi</h3>
+      <p class="desc">Umpan berkualitas untuk hasil tangkapan maksimal</p>
+      <p class="price">Rp 25.000</p>
+      <a href="https://vt.tokopedia.com/t/ZS9FdHkMEf4w4-hKjri/" target="_blank" class="btn-cart">
+        Masukkan Keranjang
+      </a>
+    </div>
+
+    <div class="card" data-kategori="lifestyle">
+      <span class="kategori">Lifestyle</span>
+      <img src="images/headset.jpeg">
+      <h3>Headset Bluetooth</h3>
+      <p class="desc">Audio jernih dengan koneksi stabil & desain modern</p>
+      <p class="price">Rp 150.000</p>
+      <a href="https://vt.tokopedia.com/t/ZS9FdH5nJ2Dor-BagKd/" target="_blank" class="btn-cart">
+        Masukkan Keranjang
+      </a>
+    </div>
+
+    <div class="card" data-kategori="lifestyle">
+      <span class="kategori">Lifestyle</span>
+      <img src="images/korek.jpeg">
+      <h3>Korek Api</h3>
+      <p class="desc">Moncis bara dengan tampilan modern dan desain menarik</p>
+      <p class="price">Rp 15.000</p>
+      <a href="https://vt.tokopedia.com/t/ZS9FLAsKpeAnU-AMV68/" target="_blank" class="btn-cart">
+        Masukkan Keranjang
+      </a>
+    </div>
+
+    <div class="card" data-kategori="lifestyle">
+      <span class="kategori">Lifestyle</span>
+      <img src="images/boneka.jpeg">
+      <h3>Gantungan Kunci</h3>
+      <p class="desc">gantungan kunci bulu lembut dan premium</p>
+      <p class="price">Rp 27.000</p>
+      <a href="https://vt.tokopedia.com/t/ZS9FL5jM5C6o3-ZRcEe/" target="_blank" class="btn-cart">
+        Masukkan Keranjang
+      </a>
+    </div>
+
+  </div>
+</section>
+
+<section id="testi" class="testi">
+  <h2>Apa Kata Mereka?</h2>
+
+  <div class="testi-container">
+    <img src="images/testi 1.jpeg">
+    <img src="images/testi 2.jpeg">
+    <img src="images/testi 3.jpeg">
+    <img src="images/testi 4.jpeg">
+    <img src="images/testi 5.jpeg">
+    <img src="images/testi 6.jpeg">
+    <img src="images/testi 7.jpeg">
+    <img src="images/testi 8.jpeg">
+  </div>
+</section>
+
+<section id="kontak" class="kontak">
+  <h2>Terhubung Dengan Kami</h2>
+
+  <div class="links">
+    <a href="https://wa.me/6287705117526" target="_blank" class="wa-btn">
+      <img src="images/WA.png">
+      WhatsApp
+    </a>
+
+    <a href="https://www.tiktok.com/@ipn.co_?_r=1&_t=ZS-964vc46mXbx" target="_blank" class="tt-btn">
+      <img src="images/tiktok.png">
+      TikTok
+    </a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 ipn.co</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
