@@ -305,3 +305,83 @@ footer {
 .dropdown-menu a:hover {
   background: #eef3ff;
 }
+
+/* =========================
+   SECTION TENTANG
+========================= */
+.tentang {
+  padding: 50px 60px;
+  text-align: center;
+  background: #ffffff;
+}
+
+.tentang h2 {
+  margin-bottom: 20px;
+}
+
+.tentang p {
+  max-width: 900px;
+  margin: auto;
+  line-height: 1.8;
+  color: #555;
+  font-size: 15px;
+}
+
+/* =========================
+   SECTION FAQ
+========================= */
+.faq {
+  padding: 50px 60px 70px;
+  text-align: center;
+  background: linear-gradient(to bottom, #f8faff, #eef3ff);
+}
+
+.faq h2 {
+  margin-bottom: 30px;
+}
+
+.faq-item {
+  max-width: 800px;
+  margin: 20px auto;
+  padding: 20px 25px;
+  background: white;
+  border-radius: 18px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.08);
+  transition: 0.3s;
+}
+
+.faq-item:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 35px rgba(0,0,0,0.12);
+}
+
+.faq-item h3 {
+  color: #667eea;
+  margin-bottom: 10px;
+}
+
+.faq-item p {
+  color: #555;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* =========================
+   RESPONSIVE
+========================= */
+@media (max-width: 768px) {
+
+  .tentang,
+  .faq {
+    padding: 40px 20px;
+  }
+
+  .tentang p {
+    font-size: 14px;
+  }
+
+  .faq-item {
+    padding: 18px;
+  }
+
+}
